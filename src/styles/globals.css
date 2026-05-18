@@ -1,0 +1,246 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+
+/* CSS Variables - Design Tokens */
+
+
+:root,
+html {
+  /* DARK MODE - PRIMARY */
+  --bg-primary: #0F1115;
+  --bg-secondary: #161A22;
+  --bg-tertiary: #1E2430;
+  --bg-hover: #1F2937;
+  --border: #2A2E37;
+  --text-primary: #E5E7EB;
+  --text-secondary: #9CA3AF;
+  --text-muted: #6B7280;
+  --accent: #2563EB;
+  --accent-text: #FFFFFF;
+  --accent-light: #1F2937;
+  --disabled: #374151;
+  --success: #16A34A;
+  --warning: #D97706;
+  --error: #DC2626;
+  --font-heading: 'Inter', sans-serif;
+  --font-body: 'Inter', 'DM Sans', sans-serif;
+  --transition-fast: 200ms ease-out;
+  --transition-normal: 300ms ease-in-out;
+  color-scheme: dark;
+}
+
+html.light {
+  /* LIGHT MODE - SECONDARY */
+  --bg-primary: #F7F7F5;
+  --bg-secondary: #FFFFFF;
+  --bg-hover: #EEF2FF;
+  --border: #E6E6E3;
+  --text-primary: #1C1C1C;
+  --text-secondary: #5F6368;
+  --text-muted: #9AA0A6;
+  --accent: #2563EB;
+  --accent-text: #FFFFFF;
+  --accent-light: #EEF2FF;
+  --disabled: #D1D5DB;
+  --success: #16A34A;
+  --warning: #D97706;
+  --error: #DC2626;
+  --font-heading: 'Inter', sans-serif;
+  --font-body: 'Inter', 'DM Sans', sans-serif;
+  --transition-fast: 200ms ease-out;
+  --transition-normal: 300ms ease-in-out;
+  color-scheme: light;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color var(--transition-normal),
+              color var(--transition-normal);
+}
+
+/* Improve long-page rendering performance by deferring offscreen sections */
+section {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 800px;
+}
+
+/* Typography */
+h1 {
+  font-family: var(--font-heading);
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-family: var(--font-heading);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+h3 {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+h4 {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+small {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Links */
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: #1d4ed8;
+}
+
+/* Focus States (Accessibility) */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--text-muted);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+/* Selection */
+::selection {
+  background-color: var(--accent);
+  color: var(--accent-text);
+}
+
+/* Remove default button styles */
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Form Elements */
+input,
+textarea,
+select {
+  font-family: inherit;
+  border-radius: 4px;
+}
+
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Image defaults */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Utility Classes */
+.no-scroll {
+  overflow: hidden;
+}
+
+.blur-sm {
+  backdrop-filter: blur(4px);
+}
+
+.blur-md {
+  backdrop-filter: blur(12px);
+}
+
+/* Animations */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

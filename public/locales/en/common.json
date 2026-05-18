@@ -1,0 +1,14 @@
+{
+  "home": {
+    "title": "Welcome to My Portfolio",
+    "description": "Professional graphic design and creative solutions."
+  },
+  "about": {
+    "title": "About Me",
+    "description": "Passionate designer with a focus on clarity and impact."
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "description": "Let's discuss your project and create something amazing together."
+  }
+}

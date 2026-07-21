@@ -165,7 +165,6 @@ NEXT_PUBLIC_SITE_URL=https://yourdomain.com
 - [ ] Testimonial carousel
 - [ ] Newsletter signup
 - [ ] Analytics integration
-- [ ] Form submission backend
 
 ## License
 
@@ -173,7 +172,7 @@ All rights reserved © 2026 Hanzla Ali
 
 ## Support
 
-For issues or questions, please reach out at contact hanzlaasahfaque@gmail.com
+For issues or questions, please reach out at contact hanzlaashfaque@gmail.com
 
 ---
 

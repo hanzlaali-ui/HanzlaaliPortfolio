@@ -1,4 +1,4 @@
-# Hanzla Ali - Graphic Design Portfolio
+# Hanzla Ali - Portfolio Design Unfolded
 
 A modern, professional portfolio website for graphic designer Hanzla Ali. Built with Next.js 15, Tailwind CSS, and Framer Motion.
 
